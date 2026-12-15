@@ -9,6 +9,6 @@
 // Row Level Security + login. JANGAN PERNAH isi kunci "service_role" / "secret".
 // ============================================================
 window.LARAS_CONFIG = {
-  supabaseUrl: '',   // contoh: 'https://abcdefghijkl.supabase.co'
-  supabaseKey: ''    // contoh: 'sb_publishable_xxxxx'
+  supabaseUrl: 'https://tjullouqmltnvbmbovga.supabase.co',   // contoh: 'https://abcdefghijkl.supabase.co'
+  supabaseKey: 'sb_publishable_xbQQyv5KDBwMu2aCgcJncg_oKMwsO3e'    // contoh: 'sb_publishable_xxxxx'
 };
